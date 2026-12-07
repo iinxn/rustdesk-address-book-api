@@ -260,6 +260,12 @@ QEMU один раз: `docker run --privileged --rm tonistiigi/binfmt --install 
 желании `.env` с секретами); `build: .` при наличии образа не используется. Проверка содержимого образа:
 `docker run --rm --entrypoint ls <image> /app/alembic/versions`.
 
+Описание репозитория на Docker Hub — `docs/DOCKERHUB.md`. `docker push` его
+не загружает: текст вставляется на сайте (Repository → Overview), не длиннее
+25 000 знаков. Подробности для него вынесены в `docs/DOCKER.md` (ссылки
+абсолютные, на GitHub `main`: файл должен быть запушен). Примеры проверять
+на опубликованном образе.
+
 ## 5. systemd
 
 Пример: `config/rustdesk-manager.service`. Он предполагает:

@@ -21,6 +21,8 @@
 | `tests/` | автотесты; временная SQLite, не `data/` |
 | `pytest.ini` | конфигурация pytest и маркер `slow` |
 | `README.md`, `docs/ru.md`, `docs/en.md` | публичная документация и быстрый старт |
+| `docs/DOCKERHUB.md` | описание образа на Docker Hub (вставляется на сайте вручную, лимит 25 000 знаков): назначение, Quick Start, клиенты, основные настройки, обновление |
+| `docs/DOCKER.md` | справочник по Docker (англ.): другие схемы compose, Docker CLI, сборка, агент, работа с `hbbs`, troubleshooting, безопасность; на него ссылается `DOCKERHUB.md` |
 | `TODO.md` | состояние разработки, следующие задачи, долг, блокеры |
 | `docs/project/`, `docs/development/`, `docs/knowledge/` | внутренняя документация для разработки/агентов |
 | `.opencode/skills/` | Skills: `project-debugging`, `sqlite-changes` (локально, в `.gitignore`) |
@@ -200,4 +202,5 @@
 - `tests/test_sysinfo_upload.py` + `app/services/device_info.py` +
   `app/api/rustdesk.py` при изменении sysinfo/refresh.
 - `README.md` + `docs/ru.md` + `docs/en.md` при изменении публичного
-  поведения/команд.
+  поведения/команд; `docs/DOCKERHUB.md` и `docs/DOCKER.md` — при изменении Docker-запуска,
+  переменных, портов или тегов.
